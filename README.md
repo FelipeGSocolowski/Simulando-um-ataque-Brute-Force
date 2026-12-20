@@ -1,4 +1,4 @@
-# **Simulação de Ataques de Força Bruta com Medusa e Kali Linux (DIO)**
+# **Simulação de Ataques de Força Bruta (DIO)**
 
 Projeto prático desenvolvido em um ambiente controlado e local para o desafio da DIO, utilizando Kali Linux em um ambiente vulnerável (Metasploitable 2) para simular cenários de ataque de força bruta, password spraying e enumeração, além de exercitar medidas de prevenção e mitigação.
 
